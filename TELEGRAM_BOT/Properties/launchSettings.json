@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TELEGRAM_BOT": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
